@@ -1,0 +1,58 @@
+name: Distribution problem
+description: Report a problem with a published download, component archive, checksum, or release.
+title: "[Distribution]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for RTCast component downloads and published release archives. This repository does not contain application source code. Do not include credentials or personal information.
+  - type: input
+    id: release
+    attributes:
+      label: Release tag
+      description: Which GitHub Release or installer version is affected?
+      placeholder: "Example: v1.2.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: variant
+    attributes:
+      label: Component variant
+      options:
+        - Standard
+        - GPU
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Problem type
+      options:
+        - Download or release asset
+        - Archive contents
+        - Checksum or manifest
+        - Other distribution problem
+    validations:
+      required: true
+  - type: input
+    id: asset
+    attributes:
+      label: Affected asset or download URL
+      description: Paste the release asset name or its public download link.
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest set of steps that shows the problem.
+    validations:
+      required: false

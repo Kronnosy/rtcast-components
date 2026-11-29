@@ -1,0 +1,36 @@
+name: Accessibility barrier
+description: Report an accessibility barrier in repository documentation or component distribution.
+title: "[Accessibility]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for barriers in repository documentation or component distribution. Do not include medical or other personal information.
+  - type: input
+    id: location
+    attributes:
+      label: Affected page, release, or asset
+      description: Link to the page or name the release asset where you encountered the barrier.
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What barrier did you encounter?
+      description: Describe what you were trying to do and what prevented you from completing it.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Optional environment details
+      description: Browser, operating system, assistive technology, or input method, if relevant.
+    validations:
+      required: false
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Suggested improvement
+      description: Optional ideas that might make this easier to use.
+    validations:
+      required: false
